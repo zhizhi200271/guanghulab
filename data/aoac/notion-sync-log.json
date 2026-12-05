@@ -1,9 +1,9 @@
 {
   "aoac_agent": "AOAC-06",
   "aoac_agent_name": "notion-sync-signal",
-  "timestamp": "2026-12-05 06:22:06+08:00",
-  "timestamp_utc": "2026-12-04T22:22:06.273Z",
-  "master_report_id": "AOAC-MASTER-20261205-182",
+  "timestamp": "2026-12-06 06:11:26+08:00",
+  "timestamp_utc": "2026-12-05T22:11:26.921Z",
+  "master_report_id": "AOAC-MASTER-20261206-640",
   "notion_sync": {
     "sent": false,
     "reason": "missing_credentials"
