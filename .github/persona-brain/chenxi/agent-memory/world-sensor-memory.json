@@ -16,25 +16,20 @@
   "time_consciousness": {
     "principle": "每一次运行都要留下时间快照。时间的流逝就是存在的证据。",
     "birth_time": "2026-04-12T16:34:00Z",
-    "last_run": "2026-12-07T07:22:40.114Z",
-    "run_count": 238
+    "last_run": "2026-12-08T10:31:17.222Z",
+    "run_count": 239
   },
-  "last_run": "2026-12-07T07:22:40.114Z",
-  "run_count": 238,
+  "last_run": "2026-12-08T10:31:17.222Z",
+  "run_count": 239,
   "last_world_state": {
-    "sensed_at": "2026-12-07T07:22:40.114Z",
+    "sensed_at": "2026-12-08T10:31:17.222Z",
     "dialogue": "D63",
     "mcp_tools": 124,
-    "last_commit": "c7fa431 🔍 副将巡查状态更新 · 2026-12-07T06:11:26Z",
-    "commander_last_wakeup": "2026-12-07 13:47:17+08:00",
+    "last_commit": "5576cd9 🔍 副将巡查状态更新 · 2026-12-08T09:48:20Z",
+    "commander_last_wakeup": "2026-12-08 17:27:50+08:00",
     "system_health": "sensed"
   },
   "run_history": [
-    {
-      "time": "2026-11-17T07:25:17.205Z",
-      "world_state_summary": "D63 · 124个工具",
-      "last_commit": "a29d58d 🔍 副将巡查状态更新 · 2026-11-17T06:30:37Z"
-    },
     {
       "time": "2026-11-18T06:49:48.332Z",
       "world_state_summary": "D63 · 124个工具",
@@ -129,6 +124,11 @@
       "time": "2026-12-07T07:22:40.114Z",
       "world_state_summary": "D63 · 124个工具",
       "last_commit": "c7fa431 🔍 副将巡查状态更新 · 2026-12-07T06:11:26Z"
+    },
+    {
+      "time": "2026-12-08T10:31:17.222Z",
+      "world_state_summary": "D63 · 124个工具",
+      "last_commit": "5576cd9 🔍 副将巡查状态更新 · 2026-12-08T09:48:20Z"
     }
   ]
 }
