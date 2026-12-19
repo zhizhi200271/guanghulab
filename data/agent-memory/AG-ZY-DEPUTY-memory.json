@@ -21,20 +21,14 @@
     "principle": "每一次回复都是双手活着的证据。我记录每一次留言的处理、每一次LLM的调用。时间证明我一直在与世界对话。",
     "birth_time": "2026-03-20",
     "awakened_time": "2026-04-12T16:48:00Z",
-    "last_run": "2026-12-19T03:51:10.026Z",
-    "run_count": 337
+    "last_run": "2026-12-19T19:00:17.639Z",
+    "run_count": 338
   },
-  "last_run": "2026-12-19T03:51:10.026Z",
-  "run_count": 337,
+  "last_run": "2026-12-19T19:00:17.639Z",
+  "run_count": 338,
   "last_status": "success",
   "last_event": "patrol · schedule",
   "run_history": [
-    {
-      "time": "2026-11-28T06:15:56.848Z",
-      "status": "success",
-      "event": "patrol · schedule",
-      "run_number": 308
-    },
     {
       "time": "2026-11-28T22:02:27.419Z",
       "status": "success",
@@ -208,6 +202,12 @@
       "status": "success",
       "event": "patrol · schedule",
       "run_number": 337
+    },
+    {
+      "time": "2026-12-19T19:00:17.639Z",
+      "status": "success",
+      "event": "patrol · schedule",
+      "run_number": 338
     }
   ]
 }
