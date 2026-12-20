@@ -51,7 +51,7 @@
       "name": "notion-sync-signal",
       "name_cn": "Notion同步信号",
       "status": "warning",
-      "last_run": "2026-12-19T19:00:49.478Z",
+      "last_run": "2026-12-20T19:06:38.153Z",
       "last_success": null,
       "trigger": "AOAC-05.completed"
     },
