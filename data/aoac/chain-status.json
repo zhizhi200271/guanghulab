@@ -59,8 +59,8 @@
       "name": "chain-repair-agent",
       "name_cn": "链路修复Agent",
       "status": "completed",
-      "last_run": "2026-12-19T19:11:46.230Z",
-      "last_success": "2026-12-19T19:11:46.230Z",
+      "last_run": "2026-12-20T19:25:29.382Z",
+      "last_success": "2026-12-20T19:25:29.382Z",
       "trigger": "receipt_db.red|schedule(23:30 CST)"
     },
     "AOAC-08": {
@@ -75,5 +75,5 @@
   "chain_health": "healthy",
   "last_full_cycle": "2026-12-20T19:06:26.124Z",
   "total_cycles": 252,
-  "total_repairs": 251
+  "total_repairs": 252
 }
