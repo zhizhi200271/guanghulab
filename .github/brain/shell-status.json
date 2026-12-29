@@ -54,11 +54,6 @@
   "AG-ZY-001": {
     "runs": [
       {
-        "start": "2026-12-19T07:40:18.214Z",
-        "end": null,
-        "result": null
-      },
-      {
         "start": "2026-12-20T07:50:12.732Z",
         "end": null,
         "result": null
@@ -102,9 +97,14 @@
         "start": "2026-12-28T09:35:53.995Z",
         "end": null,
         "result": null
+      },
+      {
+        "start": "2026-12-29T09:20:05.030Z",
+        "end": null,
+        "result": null
       }
     ],
-    "lastEnter": "2026-12-28T09:35:53.995Z",
+    "lastEnter": "2026-12-29T09:20:05.030Z",
     "currentState": "running"
   }
 }
